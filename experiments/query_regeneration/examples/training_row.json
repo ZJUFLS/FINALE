@@ -1,0 +1,9 @@
+{
+  "messages": [
+    {"role": "user", "content": "Reject blank book titles."},
+    {"role": "tool_call", "content": "{\"name\":\"read_file\"}", "loss": false},
+    {"role": "tool_response", "content": "The book list currently accepts empty titles."},
+    {"role": "tool_call", "content": "{\"name\":\"edit_file\"}", "loss": true},
+    {"role": "tool_response", "content": "Updated title validation."}
+  ]
+}
