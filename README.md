@@ -4,7 +4,7 @@
 
 <p align="center"><strong>ICLR 2027</strong></p>
 
-<p align="center">Lishui Fan<sup>1,2*</sup>, Zhiyuan Zhai<sup>3</sup>, Jingyao Li<sup>4</sup>, Bingjin Chen<sup>4</sup>, Zheng-Fan Wu<sup>4&dagger;</sup>, Zhongxin Liu<sup>1,2&dagger;</sup><br>
+<p align="center">Lishui Fan<sup>1,2,4*</sup>, Zhiyuan Zhai<sup>3,4</sup>, Jingyao Li<sup>4</sup>, Bingjin Chen<sup>4</sup>, Zheng-Fan Wu<sup>4&dagger;</sup>, Zhongxin Liu<sup>1,2&dagger;</sup><br>
 <sup>1</sup>College of Computer Science and Technology, Zhejiang University &middot; <sup>2</sup>The State Key Laboratory of Blockchain and Data Security, Zhejiang University<br>
 <sup>3</sup>Fudan University &middot; <sup>4</sup>Baidu Inc.<br>
 <sub><sup>*</sup>Work done during an internship at Baidu Inc. &middot; &dagger;Corresponding authors.</sub></p>
