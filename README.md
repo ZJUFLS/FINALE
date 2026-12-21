@@ -4,9 +4,10 @@
 
 <p align="center"><strong>ICLR 2027</strong></p>
 
-<p align="center">Lishui Fan<sup>1</sup>, Zhiyuan Zhai<sup>2</sup>, Jingyao Li<sup>3</sup>, Bingjin Chen<sup>4</sup>, Zheng-Fan Wu<sup>4&dagger;</sup>, Zhongxin Liu<sup>1&dagger;</sup><br>
-<sup>1</sup>Zhejiang University &middot; <sup>2</sup>Fudan University &middot; <sup>3</sup>The Chinese University of Hong Kong &middot; <sup>4</sup>Baidu<br>
-<sub>&dagger;Corresponding authors.</sub></p>
+<p align="center">Lishui Fan<sup>1,2</sup>, Zhiyuan Zhai<sup>3</sup>, Jingyao Li<sup>4</sup>, Bingjin Chen<sup>5</sup>, Zheng-Fan Wu<sup>5&dagger;</sup>, Zhongxin Liu<sup>1,2&dagger;</sup><br>
+<sup>1</sup>College of Computer Science and Technology, Zhejiang University &middot; <sup>2</sup>The State Key Laboratory of Blockchain and Data Security, Zhejiang University<br>
+<sup>3</sup>Fudan University &middot; <sup>4</sup>The Chinese University of Hong Kong &middot; <sup>5</sup>Baidu Inc.<br>
+<sub>&dagger;Corresponding authors: wuzhengfan@baidu.com, liu_zx@zju.edu.cn</sub></p>
 
 <p align="center"><a href="https://huggingface.co/datasets/fff/FINALE-Trajectories">Dataset</a> · <a href="https://huggingface.co/fff/FINALE-27B">FINALE-27B</a> · <a href="https://huggingface.co/fff/FINALE-35B">FINALE-35B</a> · <a href="#results">Results</a> · <a href="#quickstart">Quickstart</a> · <a href="#citation">Citation</a></p>
 
