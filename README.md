@@ -2,7 +2,13 @@
 
 <p align="center"><strong>Reconstructing Local Supervision with Terminal-Anchored Replay for End-to-End Web Agents</strong></p>
 
-<p align="center"><a href="https://huggingface.co/datasets/fff/FINALE-Trajectories">Dataset</a> · <a href="https://huggingface.co/fff/FINALE-27B">FINALE-27B</a> · <a href="https://huggingface.co/fff/FINALE-35B">FINALE-35B</a> · <a href="#results">Results</a> · <a href="#quickstart">Quickstart</a></p>
+<p align="center"><strong>ICLR 2027</strong></p>
+
+<p align="center">Lishui Fan<sup>1</sup>, Zhiyuan Zhai<sup>2</sup>, Jingyao Li<sup>3</sup>, Bingjin Chen<sup>4</sup>, Zheng-Fan Wu<sup>4&dagger;</sup>, Zhongxin Liu<sup>1&dagger;</sup><br>
+<sup>1</sup>Zhejiang University &middot; <sup>2</sup>Fudan University &middot; <sup>3</sup>The Chinese University of Hong Kong &middot; <sup>4</sup>Baidu<br>
+<sub>&dagger;Corresponding authors.</sub></p>
+
+<p align="center"><a href="https://huggingface.co/datasets/fff/FINALE-Trajectories">Dataset</a> · <a href="https://huggingface.co/fff/FINALE-27B">FINALE-27B</a> · <a href="https://huggingface.co/fff/FINALE-35B">FINALE-35B</a> · <a href="#results">Results</a> · <a href="#quickstart">Quickstart</a> · <a href="#citation">Citation</a></p>
 
 A web agent may edit the same file several times before a feature works. Which actions should it learn to repeat? FINALE uses the delivered files and passing builds to trace an implementation back to the workspace state where it began. Each extracted task pairs a local request with that state and the original sequence of tool calls.
 
@@ -19,7 +25,7 @@ Both methods keep tool calls and observations in execution order. Per-call label
 
 `datasets/mixed.jsonl.gz` contains complete trajectories interleaved with ArtifactReplay and BuildReplay examples. Each JSONL record has three fields. `property` identifies the trajectory type, `messages` contains the conversation and its supervision flags, and `tools` lists the tool schemas.
 
-Seven complete trajectories exceeded the training sequence length limit and were excluded.
+369 complete trajectories (from 39,799 selected) and 1 ArtifactReplay unit (from 82,714 deduplicated) exceeded the training sequence length limit and were excluded from the final cache. Local units extracted from the 369 over-length trajectories that fit within the context limit remain in the local components (4 parents contribute ArtifactReplay units and 365 contribute BuildReplay units).
 
 | Property | Records |
 | --- | ---: |
@@ -73,4 +79,15 @@ python3 data_synthesis/mix.py \
   --artifact-replay artifact.jsonl \
   --build-replay build.jsonl \
   --output mixed.jsonl.gz
+```
+
+## Citation
+
+```bibtex
+@inproceedings{fan2027finale,
+  title     = {{FINALE}: Reconstructing Local Supervision with Terminal-Anchored Replay for End-to-End Web Agents},
+  author    = {Fan, Lishui and Zhai, Zhiyuan and Li, Jingyao and Chen, Bingjin and Wu, Zheng-Fan and Liu, Zhongxin},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2027}
+}
 ```
